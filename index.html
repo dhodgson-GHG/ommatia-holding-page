@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ommatia — one standard of quality across your portfolio</title>
-<meta name="description" content="Ommatia brings every property under one quality standard: guided photographs, automatic GDPR review, AI-checked workmanship, human escalation and oversight, and a tamper-proof evidence trail.">
+<meta name="description" content="Ommatia checks every reported hazard and every completed repair against the standard you set — proof of quality, before anyone asks for it.">
 <meta name="theme-color" content="#1f6b45">
 <meta property="og:title" content="Ommatia">
 <meta property="og:description" content="One standard of quality, across your entire portfolio. Coming soon.">
@@ -44,15 +44,14 @@ body {
   justify-content: space-between;
   padding: 64px 80px;
 }
-main { display: flex; flex-direction: column; gap: 26px; max-width: 680px; }
-.brand { display: flex; align-items: flex-end; gap: 18px; }
+main { display: flex; flex-direction: column; gap: 26px; max-width: 760px; margin: 0 auto; align-items: center; text-align: center; }
+.brand { display: flex; align-items: flex-end; gap: 18px; justify-content: center; }
 .brand svg { width: 56px; height: 56px; margin-bottom: -1px; flex: none; }
 .wordmark { font-size: 64px; font-weight: 600; letter-spacing: -0.02em; color: var(--ink); line-height: 1; }
-.rule { width: 56px; height: 3px; background: var(--green); border-radius: 999px; }
+.brand-block { display: inline-flex; flex-direction: column; gap: 26px; align-items: stretch; }
 h1 { margin: 0; font-size: 24px; font-weight: 600; line-height: 1.4; color: var(--ink); text-wrap: pretty; }
-p { margin: 0; font-size: 15px; font-weight: 400; line-height: 1.7; max-width: 560px; text-wrap: pretty; }
+p { margin: 0; font-size: 17px; font-weight: 400; line-height: 1.75; max-width: 760px; text-wrap: pretty; }
 .chip {
-  align-self: flex-start;
   background: var(--green-tint);
   color: var(--green-deep);
   border-radius: 999px;
@@ -61,9 +60,10 @@ p { margin: 0; font-size: 15px; font-weight: 400; line-height: 1.7; max-width: 5
   font-weight: 800;
   letter-spacing: 0.11em;
 }
+.brand-block .rule { height: 3px; background: var(--green); border-radius: 999px; }
 footer {
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   gap: 16px;
   flex-wrap: wrap;
   font-size: 12.5px;
@@ -82,13 +82,15 @@ footer {
 </head>
 <body>
 <main>
-  <div class="brand">
-    <svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><g stroke="#1f6b45" stroke-width="7" stroke-linecap="round"><path d="M9 26 V16 Q9 9 16 9 H26"></path><path d="M38 9 H48 Q55 9 55 16 V26"></path><path d="M55 38 V48 Q55 55 48 55 H38"></path><path d="M26 55 H16 Q9 55 9 48 V38"></path></g><path d="M32 24 L39 28 V36 L32 40 L25 36 V28 Z" fill="#175236"></path></svg>
-    <div class="wordmark">ommatia</div>
+  <div class="brand-block">
+    <div class="brand">
+      <svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><g stroke="#1f6b45" stroke-width="7" stroke-linecap="round"><path d="M9 26 V16 Q9 9 16 9 H26"></path><path d="M38 9 H48 Q55 9 55 16 V26"></path><path d="M55 38 V48 Q55 55 48 55 H38"></path><path d="M26 55 H16 Q9 55 9 48 V38"></path></g><path d="M32 24 L39 28 V36 L32 40 L25 36 V28 Z" fill="#175236"></path></svg>
+      <div class="wordmark">ommatia</div>
+    </div>
+    <div class="rule"></div>
   </div>
-  <div class="rule"></div>
   <h1>One standard of quality, across your entire portfolio.</h1>
-  <p>Ommatia brings every property under one quality standard: guided photographs, automatic GDPR review, AI-checked workmanship, human escalation and oversight, and a tamper-proof evidence trail. From a single flat to your full portfolio, proof of quality is always at hand.</p>
+  <p>Ommatia checks every reported hazard and every completed repair against the standard you set, using photos taken within forms custom to you. Work that meets the standard is accepted automatically, while outliers are flagged for review with the evidence already assembled, so your best people spend their time on judgement, not paperwork. Every check, decision, and date is written into a permanent record for each property. Proof of quality, before anyone asks for it.</p>
   <div class="chip">COMING SOON</div>
 </main>
 <footer>
